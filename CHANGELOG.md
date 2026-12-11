@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.6...v1.0.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* install pciutils-libs for intel_gpu_top ([#38](https://github.com/thedebuggedlife/intel-gpu-exporter/issues/38)) ([2eef958](https://github.com/thedebuggedlife/intel-gpu-exporter/commit/2eef958fa4c380c68811adcac24ea5c019b4a708)), closes [#37](https://github.com/thedebuggedlife/intel-gpu-exporter/issues/37)
+
 ## [1.0.6](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.5...v1.0.6) (2026-12-03)
 
 

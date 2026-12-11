@@ -22,10 +22,10 @@ RUN \
 
 FROM base
 
-# eudev-libs is installed rather than copied so that scanners and the SBOM can see it
+# The tool's libraries are installed rather than copied so that scanners and the SBOM can see them
 RUN \
     apk upgrade --no-cache \
-    && apk add --no-cache catatonit eudev-libs python3 \
+    && apk add --no-cache catatonit eudev-libs pciutils-libs python3 \
     && rm -rf /usr/lib/python3.*/ensurepip
 
 COPY --from=tools /usr/bin/intel_gpu_top /usr/bin/intel_gpu_top.version /usr/bin/

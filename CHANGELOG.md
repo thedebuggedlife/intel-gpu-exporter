@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.7...v1.0.8) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update image packages ([3b918e8](https://github.com/thedebuggedlife/intel-gpu-exporter/commit/3b918e857cc9090e025d829ad58624b98d454845))
+
 ## [1.0.7](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.6...v1.0.7) (2026-12-11)
 
 

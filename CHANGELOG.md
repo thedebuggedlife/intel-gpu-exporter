@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.8...v1.0.9) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump library/alpine from 3.24 to 3.25 ([#40](https://github.com/thedebuggedlife/intel-gpu-exporter/issues/40)) ([b05f765](https://github.com/thedebuggedlife/intel-gpu-exporter/commit/b05f7659ccb21a11b5aa349a43c052fea06c06dd))
+
 ## [1.0.8](https://github.com/thedebuggedlife/intel-gpu-exporter/compare/v1.0.7...v1.0.8) (2026-12-16)
 
 
